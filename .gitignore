@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+mza_data/
+*.db
+lookup_results.json
+lookup_stderr.txt

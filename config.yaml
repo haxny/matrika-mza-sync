@@ -1,0 +1,206 @@
+base_url: https://www.mza.cz/actapublica
+data_dir: mza_data
+delay_discovery: 1.5
+delay_download: 0.5
+delay_per_page: 8.0           # seconds between pages (mimics human browsing)
+delay_jitter: 4.0             # random 0..4s added to per-page delay
+daily_page_cap: 300           # max pages per calendar day (~86 req/page × 300 = ~86k req/day)
+consecutive_error_threshold: 3  # consecutive failures → assume IP blocked
+backoff_hours: 36.0           # hours to pause after block detected
+max_retries: 3
+timeout: 30
+municipalities:
+  # === PRIORITY 1: Core parishes (already downloading) ===
+  2635:
+    name: Zlin-Priluky
+  842:
+    name: Luhacovice
+  1865:
+    name: Vizovice
+  2990:
+    name: Vizovice-2
+  2610:
+    name: Sumice
+
+  # === PRIORITY 2: Key municipalities ===
+  2007:
+    name: Zlin-Gottwaldov
+  2949:
+    name: Zelechovice-nad-Drevnici
+  797:
+    name: Lipa
+  366:
+    name: Frystak
+  1803:
+    name: Velehrad
+  1293:
+    name: Pozlovice
+  1740:
+    name: Uhersky-Brod
+  2980:
+    name: Uhersky-Brod-predmesti
+  421:
+    name: Holesov
+  2210:
+    name: Holesov-predmesti
+
+  # === PRIORITY 3: Zlín surroundings ===
+  2435:
+    name: Malenovice
+  2470:
+    name: Mladcova
+  2373:
+    name: Kudlov
+  2263:
+    name: Jaroslavice
+  2402:
+    name: Lhotka
+  2698:
+    name: Salas
+  2428:
+    name: Luzkovice
+  2315:
+    name: Klecuvka
+  2344:
+    name: Kostelec-u-Stipy
+  2769:
+    name: Stipa
+  586:
+    name: Kanovice
+  82:
+    name: Bohuslavice-u-Zlina
+  2008:
+    name: Zlinske-paseky
+  998:
+    name: Napajedla
+  2966:
+    name: Zlutava
+
+  # === PRIORITY 4: Fryšták area ===
+  2168:
+    name: Dolni-Ves
+  2229:
+    name: Horni-Ves
+  2881:
+    name: Vitova
+  132:
+    name: Breznice
+
+  # === PRIORITY 5: Vizovice/Slušovice area ===
+  1535:
+    name: Slusovice
+  511:
+    name: Hvozdna
+  119:
+    name: Bratrejov
+  135:
+    name: Brezova
+  538:
+    name: Jasenna
+  851:
+    name: Lutonina
+  343:
+    name: Drzkova
+  1292:
+    name: Pozdechov
+  845:
+    name: Lukov
+  849:
+    name: Lukovecek
+  1345:
+    name: Rackova
+  1827:
+    name: Vesela
+
+  # === PRIORITY 6: Luhačovice surroundings ===
+  839:
+    name: Ludkovice
+  1329:
+    name: Provodov
+  1478:
+    name: Sehradice
+  2674:
+    name: Retechov
+  2832:
+    name: Ujezdec-u-Luhacovic
+  2313:
+    name: Kladna-Zilin
+  2312:
+    name: Kladna
+  2961:
+    name: Zilin
+  1248:
+    name: Podkopna-Lhota
+  2175:
+    name: Doubravy
+  49:
+    name: Biskupice
+  486:
+    name: Hrobice
+
+  # === PRIORITY 7: Lhoty and surroundings ===
+  440:
+    name: Horni-Lhota
+  298:
+    name: Dolni-Lhota
+  990:
+    name: Myslocovice
+  2705:
+    name: Sazovice
+  1715:
+    name: Trnava
+  1933:
+    name: Zadverice-Rakova
+  2925:
+    name: Zadverice
+
+  # === PRIORITY 8: Holešov/Kroměříž area ===
+  2345:
+    name: Kostelec-u-Holesova
+  2911:
+    name: Vsetuly
+  2823:
+    name: Tucapy
+  1455:
+    name: Rymice
+  88:
+    name: Borenovice
+  1332:
+    name: Prusinovice
+  745:
+    name: Kurovice
+  501:
+    name: Hulin
+  841:
+    name: Ludslavice
+  766:
+    name: Lechotice
+  1413:
+    name: Rosteni
+  1977:
+    name: Zdounky
+  585:
+    name: Kanice
+  807:
+    name: Lisna
+
+  # === PRIORITY 9: Uherské Hradiště area ===
+  1823:
+    name: Velky-Orechov
+  1275:
+    name: Polesovice
+  1038:
+    name: Nezdenice
+  525:
+    name: Jalubi
+  2492:
+    name: Nedakonice
+  1796:
+    name: Vazany
+  89:
+    name: Boretice
+  1148:
+    name: Orechov
+
+  # === NOT FOUND in MZA (may be in SOkA archives) ===
+  # Hovězí, Domaželice, Liptál, Malý Ořechov, Lhota u Vsetína, Mokrá
